@@ -1,0 +1,1209 @@
+ID/NAME MISMATCH: id=vinicius-jr name=Vinícius Júnior
+ID/NAME MISMATCH: id=raphael-leao name=Rafael Leão
+ID/NAME MISMATCH: id=pedri-rodriguez name=Pedri González
+ID/NAME MISMATCH: id=marco-verratti name=Sandro Tonali
+ID/NAME MISMATCH: id=gio-reyna name=Giovanni Reyna
+ID/NAME MISMATCH: id=martin-odegaard name=Martin Ødegaard
+ID/NAME MISMATCH: id=bukayo-saka-2 name=Kobbie Mainoo
+MISSING careerPath: Matěj Kovář
+MISSING careerPath: David Zima
+MISSING careerPath: Tomáš Holeš
+MISSING careerPath: Robin Hranáč
+MISSING careerPath: Vladimír Coufal
+MISSING careerPath: Štěpán Chaloupek
+MISSING careerPath: Ladislav Krejčí (footballer, born 1999)
+MISSING careerPath: Vladimír Darida
+MISSING careerPath: Adam Hložek
+MISSING careerPath: Patrik Schick
+MISSING careerPath: Jan Kuchta
+MISSING careerPath: Lukáš Červ
+MISSING careerPath: Mojmír Chytil
+MISSING careerPath: David Jurásek
+MISSING careerPath: Pavel Šulc
+MISSING careerPath: Jindřich Staněk
+MISSING careerPath: Lukáš Provod
+MISSING careerPath: Michal Sadílek
+MISSING careerPath: Tomáš Chorý
+MISSING careerPath: Jaroslav Zelený
+MISSING careerPath: David Douděra
+MISSING careerPath: Tomáš Souček
+MISSING careerPath: Lukáš Horníček
+MISSING careerPath: Alexandr Sojka
+MISSING careerPath: Hugo Sochůrek
+MISSING careerPath: Denis Višinský
+MISSING careerPath: Raúl Rangel (footballer)
+MISSING careerPath: Jorge Sánchez (footballer, born 1997)
+MISSING careerPath: César Montes
+MISSING careerPath: Edson Álvarez
+MISSING careerPath: Johan Vásquez (footballer, born 1998)
+MISSING careerPath: Érik Lira
+MISSING careerPath: Luis Romo
+MISSING careerPath: Álvaro Fidalgo
+MISSING careerPath: Raúl Jiménez
+MISSING careerPath: Alexis Vega (Mexican footballer)
+MISSING careerPath: Santiago Giménez
+MISSING careerPath: Carlos Acevedo
+MISSING careerPath: Guillermo Ochoa
+MISSING careerPath: Armando González (footballer, born 2003)
+MISSING careerPath: Israel Reyes
+MISSING careerPath: Julián Quiñones
+MISSING careerPath: Orbelín Pineda
+MISSING careerPath: Obed Vargas
+MISSING careerPath: Gilberto Mora (footballer, born 2008)
+MISSING careerPath: Mateo Chávez
+MISSING careerPath: César Huerta
+MISSING careerPath: Guillermo Martínez (footballer)
+MISSING careerPath: Jesús Gallardo
+MISSING careerPath: Luis Chávez (footballer)
+MISSING careerPath: Roberto Alvarado
+MISSING careerPath: Brian Gutiérrez
+MISSING careerPath: Ronwen Williams
+MISSING careerPath: Thabang Matuludi
+MISSING careerPath: Khulumani Ndamane
+MISSING careerPath: Teboho Mokoena (soccer, born 1997)
+MISSING careerPath: Thalente Mbatha
+MISSING careerPath: Aubrey Modiba
+MISSING careerPath: Oswin Appollis
+MISSING careerPath: Tshepang Moremi
+MISSING careerPath: Lyle Foster
+MISSING careerPath: Relebohile Mofokeng
+MISSING careerPath: Themba Zwane
+MISSING careerPath: Thapelo Maseko
+MISSING careerPath: Sphephelo Sithole
+MISSING careerPath: Mbekezeli Mbokazi
+MISSING careerPath: Iqraam Rayners
+MISSING careerPath: Sipho Chaine
+MISSING careerPath: Evidence Makgopa
+MISSING careerPath: Samukele Kabini
+MISSING careerPath: Nkosinathi Sibisi
+MISSING careerPath: Khuliso Mudau
+MISSING careerPath: Ime Okon
+MISSING careerPath: Ricardo Goss
+MISSING careerPath: Jayden Adams
+MISSING careerPath: Olwethu Makhanya
+MISSING careerPath: Kamogelo Sebelebele
+MISSING careerPath: Bradley Cross (soccer)
+MISSING careerPath: Kim Seung-gyu
+MISSING careerPath: Lee Han-beom
+MISSING careerPath: Lee Gi-hyuk
+MISSING careerPath: Kim Min-jae (footballer)
+MISSING careerPath: Kim Tae-hyeon
+MISSING careerPath: Hwang In-beom
+MISSING careerPath: Son Heung-min
+MISSING careerPath: Paik Seung-ho
+MISSING careerPath: Cho Gue-sung
+MISSING careerPath: Lee Jae-sung
+MISSING careerPath: Hwang Hee-chan
+MISSING careerPath: Song Bum-keun
+MISSING careerPath: Lee Tae-seok
+MISSING careerPath: Cho Wi-je
+MISSING careerPath: Kim Moon-hwan
+MISSING careerPath: Park Jin-seob (footballer, born 1995)
+MISSING careerPath: Bae Jun-ho
+MISSING careerPath: Oh Hyeon-gyu
+MISSING careerPath: Lee Kang-in
+MISSING careerPath: Yang Hyun-jun
+MISSING careerPath: Jo Hyeon-woo
+MISSING careerPath: Seol Young-woo
+MISSING careerPath: Jens Castrop
+MISSING careerPath: Kim Jin-gyu (footballer, born 1997)
+MISSING careerPath: Eom Ji-sung
+MISSING careerPath: Lee Dong-gyeong
+MISSING careerPath: Nikola Vasilj
+MISSING careerPath: Nihad Mujakić
+MISSING careerPath: Dennis Hadžikadunić
+MISSING careerPath: Tarik Muharemović
+MISSING careerPath: Sead Kolašinac
+MISSING careerPath: Benjamin Tahirović
+MISSING careerPath: Amar Dedić
+MISSING careerPath: Armin Gigović
+MISSING careerPath: Samed Baždar
+MISSING careerPath: Ermedin Demirović
+MISSING careerPath: Edin Džeko
+MISSING careerPath: Mladen Jurkas
+MISSING careerPath: Ivan Bašić
+MISSING careerPath: Ivan Šunjić
+MISSING careerPath: Amar Memić
+MISSING careerPath: Amir Hadžiahmetović
+MISSING careerPath: Dženis Burnić
+MISSING careerPath: Nikola Katić
+MISSING careerPath: Kerim Alajbegović
+MISSING careerPath: Esmir Bajraktarević
+MISSING careerPath: Stjepan Radeljić
+MISSING careerPath: Martin Zlomislić
+MISSING careerPath: Haris Tabaković
+MISSING careerPath: Arjan Malić
+MISSING careerPath: Jovo Lukić
+MISSING careerPath: Ermin Mahmić
+MISSING careerPath: Dayne St. Clair
+MISSING careerPath: Alistair Johnston
+MISSING careerPath: Alfie Jones
+MISSING careerPath: Luc de Fougerolles
+MISSING careerPath: Joel Waterman
+MISSING careerPath: Mathieu Choinière
+MISSING careerPath: Stephen Eustáquio
+MISSING careerPath: Ismaël Koné
+MISSING careerPath: Cyle Larin
+MISSING careerPath: Liam Millar
+MISSING careerPath: Tani Oluwaseyi
+MISSING careerPath: Derek Cornelius
+MISSING careerPath: Jacob Shaffelburg
+MISSING careerPath: Moïse Bombito
+MISSING careerPath: Maxime Crépeau
+MISSING careerPath: Tajon Buchanan
+MISSING careerPath: Owen Goodman
+MISSING careerPath: Ali Ahmed (soccer)
+MISSING careerPath: Jonathan Osorio
+MISSING careerPath: Richie Laryea
+MISSING careerPath: Niko Sigur
+MISSING careerPath: Promise David
+MISSING careerPath: Nathan Saliba
+MISSING careerPath: Jayden Nelson
+MISSING careerPath: Mahmud Abunada
+MISSING careerPath: Pedro Miguel (footballer)
+MISSING careerPath: Lucas Mendes (footballer, born 1990)
+MISSING careerPath: Issa Laye
+MISSING careerPath: Jassem Gaber
+MISSING careerPath: Abdulaziz Hatem
+MISSING careerPath: Ahmed Alaaeldin
+MISSING careerPath: Edmilson Junior
+MISSING careerPath: Mohammed Muntari
+MISSING careerPath: Hassan Al-Haydos
+MISSING careerPath: Akram Afif
+MISSING careerPath: Karim Boudiaf
+MISSING careerPath: Ayoub Al-Oui
+MISSING careerPath: Homam Ahmed
+MISSING careerPath: Yusuf Abdurisag
+MISSING careerPath: Boualem Khoukhi
+MISSING careerPath: Ahmed Al-Ganehi
+MISSING careerPath: Sultan Al-Brake
+MISSING careerPath: Almoez Ali
+MISSING careerPath: Ahmed Fathy (Qatari footballer)
+MISSING careerPath: Salah Zakaria
+MISSING careerPath: Meshaal Barsham
+MISSING careerPath: Assim Madibo
+MISSING careerPath: Tahsin Jamshid
+MISSING careerPath: Al-Hashmi Al-Hussain
+MISSING careerPath: Mohamed Manai
+MISSING careerPath: Gregor Kobel
+MISSING careerPath: Miro Muheim
+MISSING careerPath: Silvan Widmer
+MISSING careerPath: Nico Elvedi
+MISSING careerPath: Manuel Akanji
+MISSING careerPath: Denis Zakaria
+MISSING careerPath: Remo Freuler
+MISSING careerPath: Johan Manzambi
+MISSING careerPath: Dan Ndoye
+MISSING careerPath: Yvon Mvogo
+MISSING careerPath: Ricardo Rodriguez (footballer)
+MISSING careerPath: Ardon Jashari
+MISSING careerPath: Djibril Sow
+MISSING careerPath: Christian Fassnacht
+MISSING careerPath: Rubén Vargas
+MISSING careerPath: Eray Cömert
+MISSING careerPath: Noah Okafor
+MISSING careerPath: Michel Aebischer
+MISSING careerPath: Marvin Keller (footballer)
+MISSING careerPath: Fabian Rieder
+MISSING careerPath: Zeki Amdouni
+MISSING careerPath: Aurèle Amenda
+MISSING careerPath: Luca Jaquez
+MISSING careerPath: Cedric Itten
+MISSING careerPath: Éderson (footballer, born 1999)
+MISSING careerPath: Gabriel Magalhães
+MISSING careerPath: Marquinhos
+MISSING careerPath: Casemiro
+MISSING careerPath: Alex Sandro
+MISSING careerPath: Bruno Guimarães
+MISSING careerPath: Matheus Cunha
+MISSING careerPath: Neymar
+MISSING careerPath: Weverton (footballer, born 1987)
+MISSING careerPath: Danilo (footballer, born July 1991)
+MISSING careerPath: Gleison Bremer
+MISSING careerPath: Léo Pereira (footballer, born 1996)
+MISSING careerPath: Douglas Santos (footballer, born 1994)
+MISSING careerPath: Fabinho (footballer, born 1993)
+MISSING careerPath: Danilo (footballer, born 2001)
+MISSING careerPath: Endrick (footballer, born 2006)
+MISSING careerPath: Lucas Paquetá
+MISSING careerPath: Luiz Henrique (footballer, born 2001)
+MISSING careerPath: Ederson (footballer, born 1993)
+MISSING careerPath: Roger Ibañez
+MISSING careerPath: Igor Thiago
+MISSING careerPath: Rayan (footballer, born 2006)
+MISSING careerPath: Johny Placide
+MISSING careerPath: Carlens Arcus
+MISSING careerPath: Keeto Thermoncy
+MISSING careerPath: Ricardo Adé
+MISSING careerPath: Hannes Delcroix
+MISSING careerPath: Carl Sainté
+MISSING careerPath: Derrick Etienne Jr.
+MISSING careerPath: Martin Expérience
+MISSING careerPath: Duckens Nazon
+MISSING careerPath: Jean-Ricner Bellegarde
+MISSING careerPath: Louicius Deedson
+MISSING careerPath: Alexandre Pierre
+MISSING careerPath: Duke Lacroix
+MISSING careerPath: Garven Metusala
+MISSING careerPath: Ruben Providence
+MISSING careerPath: Lenny Joseph
+MISSING careerPath: Danley Jean Jacques
+MISSING careerPath: Wilson Isidor
+MISSING careerPath: Yassin Fortuné
+MISSING careerPath: Frantzdy Pierrot
+MISSING careerPath: Josué Casimir
+MISSING careerPath: Jean-Kévin Duverne
+MISSING careerPath: Josué Duverger
+MISSING careerPath: Wilguens Paugain
+MISSING careerPath: Dominique Simon
+MISSING careerPath: Woodensky Pierre
+MISSING careerPath: Yassine Bounou
+MISSING careerPath: Noussair Mazraoui
+MISSING careerPath: Sofyan Amrabat
+MISSING careerPath: Marwane Saâdane
+MISSING careerPath: Ayyoub Bouaddi
+MISSING careerPath: Chemsdine Talbi
+MISSING careerPath: Azzedine Ounahi
+MISSING careerPath: Soufiane Rahimi
+MISSING careerPath: Brahim Díaz
+MISSING careerPath: Ismael Saibari
+MISSING careerPath: Munir Mohamedi
+MISSING careerPath: Zakaria El Ouahdi
+MISSING careerPath: Issa Diop (footballer)
+MISSING careerPath: Samir El Mourabet
+MISSING careerPath: Gessime Yassine
+MISSING careerPath: Amine Sbaï
+MISSING careerPath: Chadi Riad
+MISSING careerPath: Youssef Belammari
+MISSING careerPath: Ayoub El Kaabi
+MISSING careerPath: Ayoube Amaimouni
+MISSING careerPath: Ahmed Reda Tagnaouti
+MISSING careerPath: Bilal El Khannouss
+MISSING careerPath: Neil El Aynaoui
+MISSING careerPath: Redouane Halhal
+MISSING careerPath: Anass Salah-Eddine
+MISSING careerPath: Angus Gunn
+MISSING careerPath: Aaron Hickey
+MISSING careerPath: Andy Robertson
+MISSING careerPath: Scott McTominay
+MISSING careerPath: Grant Hanley
+MISSING careerPath: Kieran Tierney
+MISSING careerPath: John McGinn
+MISSING careerPath: Tyler Fletcher
+MISSING careerPath: Lyndon Dykes
+MISSING careerPath: Ché Adams
+MISSING careerPath: Ryan Christie
+MISSING careerPath: Liam Kelly (footballer, born 1996)
+MISSING careerPath: Jack Hendry (footballer, born 1995)
+MISSING careerPath: Ross Stewart (footballer, born 1996)
+MISSING careerPath: John Souttar
+MISSING careerPath: Dominic Hyam
+MISSING careerPath: Ben Gannon-Doak
+MISSING careerPath: George Hirst (footballer)
+MISSING careerPath: Lewis Ferguson
+MISSING careerPath: Lawrence Shankland
+MISSING careerPath: Craig Gordon
+MISSING careerPath: Nathan Patterson (footballer)
+MISSING careerPath: Kenny McLean
+MISSING careerPath: Anthony Ralston
+MISSING careerPath: Findlay Curtis
+MISSING careerPath: Scott McKenna
+MISSING careerPath: Mathew Ryan
+MISSING careerPath: Miloš Degenek
+MISSING careerPath: Alessandro Circati
+MISSING careerPath: Jacob Italiano
+MISSING careerPath: Jordan Bos
+MISSING careerPath: Jason Geria
+MISSING careerPath: Mathew Leckie
+MISSING careerPath: Connor Metcalfe
+MISSING careerPath: Mohamed Touré (soccer, born 2004)
+MISSING careerPath: Ajdin Hrustic
+MISSING careerPath: Awer Mabil
+MISSING careerPath: Paul Izzo
+MISSING careerPath: Aiden O'Neill
+MISSING careerPath: Cammy Devlin
+MISSING careerPath: Kai Trewin
+MISSING careerPath: Aziz Behich
+MISSING careerPath: Nestory Irankunda
+MISSING careerPath: Patrick Beach
+MISSING careerPath: Harry Souttar
+MISSING careerPath: Cristian Volpato
+MISSING careerPath: Cameron Burgess
+MISSING careerPath: Jackson Irvine
+MISSING careerPath: Nishan Velupillay
+MISSING careerPath: Paul Okon-Engstler
+MISSING careerPath: Lucas Herrington
+MISSING careerPath: Tete Yengi
+MISSING careerPath: Gatito Fernández
+MISSING careerPath: Gustavo Velázquez
+MISSING careerPath: Omar Alderete
+MISSING careerPath: Juan José Cáceres
+MISSING careerPath: Fabián Balbuena
+MISSING careerPath: Júnior Alonso
+MISSING careerPath: Ramón Sosa
+MISSING careerPath: Diego Gómez (Paraguayan footballer)
+MISSING careerPath: Antonio Sanabria
+MISSING careerPath: Miguel Almirón
+MISSING careerPath: Maurício (footballer, born 2001)
+MISSING careerPath: Orlando Gill
+MISSING careerPath: José Canale
+MISSING careerPath: Andrés Cubas
+MISSING careerPath: Gustavo Gómez
+MISSING careerPath: Damián Bobadilla
+MISSING careerPath: Kaku (footballer)
+MISSING careerPath: Álex Arce
+MISSING careerPath: Julio Enciso (footballer, born 2004)
+MISSING careerPath: Braian Ojeda
+MISSING careerPath: Gabriel Ávalos
+MISSING careerPath: Gastón Olveira
+MISSING careerPath: Matías Galarza (Paraguayan footballer)
+MISSING careerPath: Gustavo Caballero
+MISSING careerPath: Isidro Pitta
+MISSING careerPath: Alexandro Maidana
+MISSING careerPath: Mert Günok
+MISSING careerPath: Zeki Çelik
+MISSING careerPath: Merih Demiral
+MISSING careerPath: Çağlar Söyüncü
+MISSING careerPath: Salih Özcan
+MISSING careerPath: Orkun Kökçü
+MISSING careerPath: Kerem Aktürkoğlu
+MISSING careerPath: Arda Güler
+MISSING careerPath: Deniz Gül
+MISSING careerPath: Hakan Çalhanoğlu
+MISSING careerPath: Kenan Yıldız
+MISSING careerPath: Altay Bayındır
+MISSING careerPath: Eren Elmalı
+MISSING careerPath: Abdülkerim Bardakcı
+MISSING careerPath: Ozan Kabak
+MISSING careerPath: İsmail Yüksek
+MISSING careerPath: İrfan Can Kahveci
+MISSING careerPath: Mert Müldür
+MISSING careerPath: Yunus Akgün
+MISSING careerPath: Ferdi Kadıoğlu
+MISSING careerPath: Barış Alper Yılmaz
+MISSING careerPath: Kaan Ayhan
+MISSING careerPath: Uğurcan Çakır
+MISSING careerPath: Oğuz Aydın
+MISSING careerPath: Samet Akaydin
+MISSING careerPath: Can Uzun
+MISSING careerPath: Matt Turner (soccer)
+MISSING careerPath: Sergiño Dest
+MISSING careerPath: Chris Richards (soccer)
+MISSING careerPath: Tyler Adams
+MISSING careerPath: Antonee Robinson
+MISSING careerPath: Auston Trusty
+MISSING careerPath: Ricardo Pepi
+MISSING careerPath: Brenden Aaronson
+MISSING careerPath: Miles Robinson (soccer)
+MISSING careerPath: Tim Ream
+MISSING careerPath: Sebastian Berhalter
+MISSING careerPath: Cristian Roldan
+MISSING careerPath: Alex Freeman
+MISSING careerPath: Malik Tillman
+MISSING careerPath: Max Arfsten
+MISSING careerPath: Haji Wright
+MISSING careerPath: Folarin Balogun
+MISSING careerPath: Mark McKenzie (soccer, born 1999)
+MISSING careerPath: Joe Scally
+MISSING careerPath: Matt Freese
+MISSING careerPath: Chris Brady (soccer)
+MISSING careerPath: Alejandro Zendejas
+MISSING careerPath: Eloy Room
+MISSING careerPath: Shurandy Sambo
+MISSING careerPath: Juriën Gaari
+MISSING careerPath: Roshon van Eijma
+MISSING careerPath: Sherel Floranus
+MISSING careerPath: Godfried Roemeratoe
+MISSING careerPath: Juninho Bacuna
+MISSING careerPath: Livano Comenencia
+MISSING careerPath: Jürgen Locadia
+MISSING careerPath: Leandro Bacuna
+MISSING careerPath: Jeremy Antonisse
+MISSING careerPath: Sontje Hansen
+MISSING careerPath: Tyrese Noslin
+MISSING careerPath: Kenji Gorré
+MISSING careerPath: Ar'jany Martha
+MISSING careerPath: Jearl Margaritha
+MISSING careerPath: Brandley Kuwas
+MISSING careerPath: Armando Obispo
+MISSING careerPath: Gervane Kastaneer
+MISSING careerPath: Joshua Brenet
+MISSING careerPath: Tahith Chong
+MISSING careerPath: Kevin Felida
+MISSING careerPath: Riechedly Bazoer
+MISSING careerPath: Deveron Fonville
+MISSING careerPath: Tyrick Bodak
+MISSING careerPath: Trevor Doornbusch
+MISSING careerPath: Hernán Galíndez
+MISSING careerPath: Félix Torres (footballer, born 1997)
+MISSING careerPath: Piero Hincapié
+MISSING careerPath: Joel Ordóñez
+MISSING careerPath: Jordy Alcívar
+MISSING careerPath: Willian Pacho
+MISSING careerPath: Pervis Estupiñán
+MISSING careerPath: Anthony Valencia
+MISSING careerPath: John Yeboah
+MISSING careerPath: Kendry Páez
+MISSING careerPath: Kevin Rodríguez (footballer, born 2000)
+MISSING careerPath: Moisés Ramírez
+MISSING careerPath: Enner Valencia
+MISSING careerPath: Alan Minda
+MISSING careerPath: Pedro Vite
+MISSING careerPath: Jordy Caicedo
+MISSING careerPath: Ángelo Preciado
+MISSING careerPath: Denil Castillo
+MISSING careerPath: Gonzalo Plata
+MISSING careerPath: Nilson Angulo
+MISSING careerPath: Alan Franco (footballer, born 1998)
+MISSING careerPath: Gonzalo Valle
+MISSING careerPath: Moisés Caicedo
+MISSING careerPath: Jeremy Arévalo
+MISSING careerPath: Jackson Porozo
+MISSING careerPath: Yaimar Medina
+MISSING careerPath: Manuel Neuer
+MISSING careerPath: Antonio Rüdiger
+MISSING careerPath: Waldemar Anton
+MISSING careerPath: Jonathan Tah
+MISSING careerPath: Aleksandar Pavlović (footballer)
+MISSING careerPath: Kai Havertz
+MISSING careerPath: Leon Goretzka
+MISSING careerPath: Jamie Leweling
+MISSING careerPath: Nick Woltemade
+MISSING careerPath: Oliver Baumann
+MISSING careerPath: Pascal Groß
+MISSING careerPath: Maximilian Beier
+MISSING careerPath: Nico Schlotterbeck
+MISSING careerPath: Angelo Stiller
+MISSING careerPath: Nathaniel Brown (footballer)
+MISSING careerPath: Leroy Sané
+MISSING careerPath: Nadiem Amiri
+MISSING careerPath: Alexander Nübel
+MISSING careerPath: David Raum
+MISSING careerPath: Felix Nmecha
+MISSING careerPath: Malick Thiaw
+MISSING careerPath: Assan Ouédraogo
+MISSING careerPath: Deniz Undav
+MISSING careerPath: Yahia Fofana
+MISSING careerPath: Ousmane Diomande
+MISSING careerPath: Ghislain Konan
+MISSING careerPath: Jean Michaël Seri
+MISSING careerPath: Wilfried Singo
+MISSING careerPath: Seko Fofana
+MISSING careerPath: Odilon Kossounou
+MISSING careerPath: Franck Kessié
+MISSING careerPath: Ange-Yoan Bonny
+MISSING careerPath: Simon Adingra
+MISSING careerPath: Yan Diomande
+MISSING careerPath: Elye Wahi
+MISSING careerPath: Christopher Opéri
+MISSING careerPath: Oumar Diakité
+MISSING careerPath: Amad Diallo
+MISSING careerPath: Mohamed Koné (footballer, born 2002)
+MISSING careerPath: Guéla Doué
+MISSING careerPath: Ibrahim Sangaré (Ivorian footballer)
+MISSING careerPath: Nicolas Pépé
+MISSING careerPath: Emmanuel Agbadou
+MISSING careerPath: Evan Ndicka
+MISSING careerPath: Evann Guessand
+MISSING careerPath: Alban Lafont
+MISSING careerPath: Bazoumana Touré
+MISSING careerPath: Parfait Guiagon
+MISSING careerPath: Christ Inao Oulaï
+MISSING careerPath: Zion Suzuki
+MISSING careerPath: Yukinari Sugawara
+MISSING careerPath: Shōgo Taniguchi
+MISSING careerPath: Kō Itakura
+MISSING careerPath: Yūto Nagatomo
+MISSING careerPath: Shūto Machino
+MISSING careerPath: Ao Tanaka
+MISSING careerPath: Takefusa Kubo
+MISSING careerPath: Keisuke Gotō
+MISSING careerPath: Daizen Maeda
+MISSING careerPath: Keisuke Ōsako
+MISSING careerPath: Keito Nakamura
+MISSING careerPath: Junya Itō
+MISSING careerPath: Daichi Kamada
+MISSING careerPath: Tsuyoshi Watanabe
+MISSING careerPath: Yuito Suzuki
+MISSING careerPath: Ayase Ueda
+MISSING careerPath: Kōki Ogawa (footballer)
+MISSING careerPath: Ayumu Seko
+MISSING careerPath: Hiroki Itō (footballer, born 1999)
+MISSING careerPath: Takehiro Tomiyasu
+MISSING careerPath: Tomoki Hayakawa
+MISSING careerPath: Kaishū Sano
+MISSING careerPath: Junnosuke Suzuki
+MISSING careerPath: Kento Shiogai
+MISSING careerPath: Bart Verbruggen
+MISSING careerPath: Lutsharel Geertruida
+MISSING careerPath: Marten de Roon
+MISSING careerPath: Nathan Aké
+MISSING careerPath: Jan Paul van Hecke
+MISSING careerPath: Justin Kluivert
+MISSING careerPath: Ryan Gravenberch
+MISSING careerPath: Wout Weghorst
+MISSING careerPath: Memphis Depay
+MISSING careerPath: Mats Wieffer
+MISSING careerPath: Robin Roefs
+MISSING careerPath: Tijjani Reijnders
+MISSING careerPath: Micky van de Ven
+MISSING careerPath: Guus Til
+MISSING careerPath: Noa Lang
+MISSING careerPath: Donyell Malen
+MISSING careerPath: Brian Brobbey
+MISSING careerPath: Teun Koopmeiners
+MISSING careerPath: Frenkie de Jong
+MISSING careerPath: Denzel Dumfries
+MISSING careerPath: Mark Flekken
+MISSING careerPath: Crysencio Summerville
+MISSING careerPath: Jorrel Hato
+MISSING careerPath: Quinten Timber
+MISSING careerPath: Jacob Widell Zetterström
+MISSING careerPath: Gustaf Lagerbielke (footballer)
+MISSING careerPath: Victor Lindelöf
+MISSING careerPath: Isak Hien
+MISSING careerPath: Gabriel Gudmundsson
+MISSING careerPath: Herman Johansson
+MISSING careerPath: Lucas Bergvall
+MISSING careerPath: Daniel Svensson (footballer, born 2002)
+MISSING careerPath: Alexander Isak
+MISSING careerPath: Benjamin Nygren
+MISSING careerPath: Anthony Elanga
+MISSING careerPath: Viktor Johansson
+MISSING careerPath: Ken Sema
+MISSING careerPath: Hjalmar Ekdal
+MISSING careerPath: Carl Starfelt
+MISSING careerPath: Jesper Karlström
+MISSING careerPath: Viktor Gyökeres
+MISSING careerPath: Yasin Ayari
+MISSING careerPath: Mattias Svanberg
+MISSING careerPath: Eric Smith (Swedish footballer)
+MISSING careerPath: Alexander Bernhardsson
+MISSING careerPath: Besfort Zeneli
+MISSING careerPath: Kristoffer Nordfeldt
+MISSING careerPath: Elliot Stroud
+MISSING careerPath: Gustaf Nilsson (footballer, born 1997)
+MISSING careerPath: Taha Ali
+MISSING careerPath: Mouhib Chamakh
+MISSING careerPath: Ali Abdi (footballer)
+MISSING careerPath: Montassar Talbi
+MISSING careerPath: Omar Rekik
+MISSING careerPath: Adem Arous
+MISSING careerPath: Dylan Bronn
+MISSING careerPath: Elias Achouri
+MISSING careerPath: Elias Saad
+MISSING careerPath: Hazem Mastouri
+MISSING careerPath: Hannibal Mejbri
+MISSING careerPath: Ismaël Gharbi
+MISSING careerPath: Mortadha Ben Ouanes
+MISSING careerPath: Rani Khedira
+MISSING careerPath: Khalil Ayari
+MISSING careerPath: Hadj Mahmoud
+MISSING careerPath: Aymen Dahmen
+MISSING careerPath: Ellyes Skhiri
+MISSING careerPath: Rayan Elloumi
+MISSING careerPath: Firas Chaouat
+MISSING careerPath: Yan Valery
+MISSING careerPath: Mohamed Amine Ben Hamida
+MISSING careerPath: Sabri Ben Hessen
+MISSING careerPath: Moutaz Neffati
+MISSING careerPath: Raed Chikhaoui
+MISSING careerPath: Anis Ben Slimane
+MISSING careerPath: Sebastian Tounekti
+MISSING careerPath: Thibaut Courtois
+MISSING careerPath: Zeno Debast
+MISSING careerPath: Arthur Theate
+MISSING careerPath: Brandon Mechele
+MISSING careerPath: Maxim De Cuyper
+MISSING careerPath: Axel Witsel
+MISSING careerPath: Youri Tielemans
+MISSING careerPath: Romelu Lukaku
+MISSING careerPath: Leandro Trossard
+MISSING careerPath: Jérémy Doku
+MISSING careerPath: Senne Lammens
+MISSING careerPath: Mike Penders
+MISSING careerPath: Dodi Lukébakio
+MISSING careerPath: Thomas Meunier
+MISSING careerPath: Koni De Winter
+MISSING careerPath: Charles De Ketelaere
+MISSING careerPath: Joaquin Seys
+MISSING careerPath: Diego Moreira
+MISSING careerPath: Hans Vanaken
+MISSING careerPath: Timothy Castagne
+MISSING careerPath: Alexis Saelemaekers
+MISSING careerPath: Nicolas Raskin
+MISSING careerPath: Amadou Onana
+MISSING careerPath: Nathan Ngoy
+MISSING careerPath: Matias Fernandez-Pardo
+MISSING careerPath: Mohamed El Shenawy
+MISSING careerPath: Yasser Ibrahim
+MISSING careerPath: Mohamed Hany
+MISSING careerPath: Hossam Abdelmaguid
+MISSING careerPath: Ramy Rabia
+MISSING careerPath: Mohamed Abdelmonem
+MISSING careerPath: Trézéguet (Egyptian footballer)
+MISSING careerPath: Emam Ashour
+MISSING careerPath: Hamza Abdelkarim
+MISSING careerPath: Mohamed Salah
+MISSING careerPath: Mostafa Ziko
+MISSING careerPath: Haissem Hassan
+MISSING careerPath: Ahmed Fatouh
+MISSING careerPath: Hamdy Fathy
+MISSING careerPath: Karim Hafez
+MISSING careerPath: El Mahdy Soliman
+MISSING careerPath: Mohanad Lasheen
+MISSING careerPath: Nabil Emad
+MISSING careerPath: Marwan Attia
+MISSING careerPath: Ibrahim Adel
+MISSING careerPath: Mahmoud Saber
+MISSING careerPath: Omar Marmoush
+MISSING careerPath: Mostafa Shobeir
+MISSING careerPath: Tarek Alaa (footballer, born 2002)
+MISSING careerPath: Zizo (footballer)
+MISSING careerPath: Mohamed Alaa
+MISSING careerPath: Alireza Beiranvand
+MISSING careerPath: Saleh Hardani
+MISSING careerPath: Ehsan Hajsafi
+MISSING careerPath: Shojae Khalilzadeh
+MISSING careerPath: Milad Mohammadi
+MISSING careerPath: Saeid Ezatolahi
+MISSING careerPath: Alireza Jahanbakhsh
+MISSING careerPath: Mohammad Mohebi
+MISSING careerPath: Mehdi Taremi
+MISSING careerPath: Mehdi Ghayedi
+MISSING careerPath: Ali Alipour
+MISSING careerPath: Payam Niazmand
+MISSING careerPath: Hossein Kanaanizadegan
+MISSING careerPath: Saman Ghoddos
+MISSING careerPath: Rouzbeh Cheshmi
+MISSING careerPath: Mehdi Torabi
+MISSING careerPath: Aria Yousefi
+MISSING careerPath: Amirhossein Hosseinzadeh
+MISSING careerPath: Ali Nemati
+MISSING careerPath: Shahriyar Moghanlou
+MISSING careerPath: Mohammad Ghorbani (footballer)
+MISSING careerPath: Hossein Hosseini (footballer, born 1992)
+MISSING careerPath: Ramin Rezaeian
+MISSING careerPath: Dennis Eckert
+MISSING careerPath: Danial Eiri
+MISSING careerPath: Amirmohammad Razzaghinia
+MISSING careerPath: Max Crocombe
+MISSING careerPath: Tim Payne (footballer)
+MISSING careerPath: Francis de Vries
+MISSING careerPath: Tyler Bindon
+MISSING careerPath: Michael Boxall
+MISSING careerPath: Joe Bell (footballer)
+MISSING careerPath: Matthew Garbett
+MISSING careerPath: Marko Stamenić
+MISSING careerPath: Chris Wood (footballer, born 1991)
+MISSING careerPath: Sarpreet Singh
+MISSING careerPath: Elijah Just
+MISSING careerPath: Alex Paulsen
+MISSING careerPath: Liberato Cacace
+MISSING careerPath: Alex Rufer
+MISSING careerPath: Nando Pijnaker
+MISSING careerPath: Finn Surman
+MISSING careerPath: Kosta Barbarouses
+MISSING careerPath: Ben Waine
+MISSING careerPath: Ben Old
+MISSING careerPath: Callum McCowatt
+MISSING careerPath: Jesse Randall
+MISSING careerPath: Michael Woud
+MISSING careerPath: Ryan Thomas (footballer)
+MISSING careerPath: Callan Elliot
+MISSING careerPath: Lachlan Bayliss
+MISSING careerPath: Tommy Smith (footballer, born 1990)
+MISSING careerPath: Vozinha
+MISSING careerPath: Stopira
+MISSING careerPath: Diney (footballer, born 1995)
+MISSING careerPath: Roberto Lopes (footballer, born 1992)
+MISSING careerPath: Logan Costa
+MISSING careerPath: Kevin Pina (footballer)
+MISSING careerPath: Jovane Cabral
+MISSING careerPath: João Paulo Fernandes (footballer)
+MISSING careerPath: Gilson Benchimol
+MISSING careerPath: Jamiro Monteiro
+MISSING careerPath: Garry Rodrigues
+MISSING careerPath: Márcio Rosa
+MISSING careerPath: Sidny Lopes Cabral
+MISSING careerPath: Deroy Duarte
+MISSING careerPath: Laros Duarte
+MISSING careerPath: Yannick Semedo
+MISSING careerPath: Willy Semedo
+MISSING careerPath: Telmo Arcanjo
+MISSING careerPath: Dailon Livramento
+MISSING careerPath: Ryan Mendes
+MISSING careerPath: Nuno da Costa
+MISSING careerPath: Steven Moreira
+MISSING careerPath: CJ dos Santos
+MISSING careerPath: Wagner Pina
+MISSING careerPath: Kelvin Pires
+MISSING careerPath: Hélio Varela
+MISSING careerPath: Nawaf Al-Aqidi
+MISSING careerPath: Ali Majrashi
+MISSING careerPath: Ali Lajami
+MISSING careerPath: Abdulelah Al-Amri
+MISSING careerPath: Hassan Al-Tambakti
+MISSING careerPath: Nasser Al-Dawsari
+MISSING careerPath: Musab Al-Juwayr
+MISSING careerPath: Ayman Yahya
+MISSING careerPath: Firas Al-Buraikan
+MISSING careerPath: Salem Al-Dawsari
+MISSING careerPath: Saleh Al-Shehri
+MISSING careerPath: Saud Abdulhamid
+MISSING careerPath: Nawaf Boushal
+MISSING careerPath: Hassan Kadesh
+MISSING careerPath: Abdullah Al-Khaibari
+MISSING careerPath: Ziyad Al-Johani
+MISSING careerPath: Khalid Al-Ghannam
+MISSING careerPath: Alaa Al-Hejji
+MISSING careerPath: Abdullah Al-Hamdan
+MISSING careerPath: Sultan Mandash
+MISSING careerPath: Mohammed Al-Owais
+MISSING careerPath: Ahmed Al-Kassar
+MISSING careerPath: Mohamed Kanno
+MISSING careerPath: Moteb Al-Harbi
+MISSING careerPath: Jehad Thakri
+MISSING careerPath: Mohammed Abu Al-Shamat
+MISSING careerPath: David Raya
+MISSING careerPath: Marc Pubill
+MISSING careerPath: Álex Grimaldo
+MISSING careerPath: Eric García (footballer, born 2001)
+MISSING careerPath: Marcos Llorente
+MISSING careerPath: Mikel Merino
+MISSING careerPath: Ferran Torres
+MISSING careerPath: Fabián Ruiz
+MISSING careerPath: Gavi (footballer)
+MISSING careerPath: Dani Olmo
+MISSING careerPath: Yéremy Pino
+MISSING careerPath: Pedro Porro
+MISSING careerPath: Joan Garcia
+MISSING careerPath: Aymeric Laporte
+MISSING careerPath: Rodri (footballer, born 1996)
+MISSING careerPath: Nico Williams
+MISSING careerPath: Martín Zubimendi
+MISSING careerPath: Mikel Oyarzabal
+MISSING careerPath: Pau Cubarsí
+MISSING careerPath: Unai Simón
+MISSING careerPath: Marc Cucurella
+MISSING careerPath: Víctor Muñoz (footballer, born 2003)
+MISSING careerPath: Borja Iglesias
+MISSING careerPath: Sergio Rochet
+MISSING careerPath: José María Giménez
+MISSING careerPath: Sebastián Cáceres
+MISSING careerPath: Ronald Araújo
+MISSING careerPath: Manuel Ugarte (footballer)
+MISSING careerPath: Rodrigo Bentancur
+MISSING careerPath: Nicolás de la Cruz
+MISSING careerPath: Giorgian de Arrascaeta
+MISSING careerPath: Facundo Pellistri
+MISSING careerPath: Santiago Mele
+MISSING careerPath: Guillermo Varela
+MISSING careerPath: Agustín Canobbio
+MISSING careerPath: Emiliano Martínez (footballer, born 1999)
+MISSING careerPath: Mathías Olivera
+MISSING careerPath: Matías Viña
+MISSING careerPath: Brian Rodríguez
+MISSING careerPath: Rodrigo Aguirre
+MISSING careerPath: Maximiliano Araújo
+MISSING careerPath: Federico Viñas
+MISSING careerPath: Joaquín Piquerez
+MISSING careerPath: Fernando Muslera
+MISSING careerPath: Santiago Bueno
+MISSING careerPath: Juan Manuel Sanabria
+MISSING careerPath: Rodrigo Zalazar
+MISSING careerPath: Brice Samba
+MISSING careerPath: Malo Gusto
+MISSING careerPath: Lucas Digne
+MISSING careerPath: Dayot Upamecano
+MISSING careerPath: Jules Koundé
+MISSING careerPath: Manu Koné
+MISSING careerPath: Ousmane Dembélé
+MISSING careerPath: Aurélien Tchouaméni
+MISSING careerPath: Michael Olise
+MISSING careerPath: Bradley Barcola
+MISSING careerPath: N'Golo Kanté
+MISSING careerPath: Adrien Rabiot
+MISSING careerPath: Ibrahima Konaté
+MISSING careerPath: Mike Maignan
+MISSING careerPath: William Saliba
+MISSING careerPath: Warren Zaïre-Emery
+MISSING careerPath: Théo Hernandez
+MISSING careerPath: Désiré Doué
+MISSING careerPath: Lucas Hernandez
+MISSING careerPath: Jean-Philippe Mateta
+MISSING careerPath: Robin Risser
+MISSING careerPath: Rayan Cherki
+MISSING careerPath: Maghnes Akliouche
+MISSING careerPath: Maxence Lacroix
+MISSING careerPath: Fahad Talib
+MISSING careerPath: Rebin Sulaka
+MISSING careerPath: Hussein Ali (footballer, born 2002)
+MISSING careerPath: Zaid Tahseen
+MISSING careerPath: Akam Hashim
+MISSING careerPath: Manaf Younis
+MISSING careerPath: Youssef Amyn
+MISSING careerPath: Ibrahim Bayesh
+MISSING careerPath: Ali Al-Hamadi
+MISSING careerPath: Mohanad Ali
+MISSING careerPath: Ahmed Qasem
+MISSING careerPath: Jalal Hassan
+MISSING careerPath: Ali Yousif
+MISSING careerPath: Zidane Iqbal
+MISSING careerPath: Ahmed Maknzi
+MISSING careerPath: Amir Al-Ammari
+MISSING careerPath: Ali Jasim
+MISSING careerPath: Aymen Hussein
+MISSING careerPath: Kevin Yakob
+MISSING careerPath: Aimar Sher
+MISSING careerPath: Marko Farji
+MISSING careerPath: Ahmed Basil
+MISSING careerPath: Merchas Doski
+MISSING careerPath: Zaid Ismail
+MISSING careerPath: Mustafa Saadoon (footballer, born 2001)
+MISSING careerPath: Frans Putros
+MISSING careerPath: Ørjan Nyland
+MISSING careerPath: Morten Thorsby
+MISSING careerPath: Kristoffer Ajer
+MISSING careerPath: Leo Østigård
+MISSING careerPath: David Møller Wolfe
+MISSING careerPath: Patrick Berg
+MISSING careerPath: Alexander Sørloth
+MISSING careerPath: Sander Berge
+MISSING careerPath: Jørgen Strand Larsen
+MISSING careerPath: Sander Tangvik
+MISSING careerPath: Egil Selvik
+MISSING careerPath: Fredrik Aursnes
+MISSING careerPath: Fredrik André Bjørkan
+MISSING careerPath: Marcus Holmgren Pedersen
+MISSING careerPath: Torbjørn Heggem
+MISSING careerPath: Kristian Thorstvedt
+MISSING careerPath: Thelo Aasgaard
+MISSING careerPath: Antonio Nusa
+MISSING careerPath: Andreas Schjelderup
+MISSING careerPath: Oscar Bobb
+MISSING careerPath: Jens Petter Hauge
+MISSING careerPath: Sondre Langås
+MISSING careerPath: Henrik Falchener
+MISSING careerPath: Julian Ryerson
+MISSING careerPath: Yehvann Diouf
+MISSING careerPath: Mamadou Sarr
+MISSING careerPath: Kalidou Koulibaly
+MISSING careerPath: Abdoulaye Seck (footballer, born 1992)
+MISSING careerPath: Idrissa Gueye
+MISSING careerPath: Pathé Ciss
+MISSING careerPath: Assane Diao
+MISSING careerPath: Lamine Camara
+MISSING careerPath: Bamba Dieng
+MISSING careerPath: Cherif Ndiaye
+MISSING careerPath: Iliman Ndiaye
+MISSING careerPath: Ismail Jakobs
+MISSING careerPath: Krépin Diatta
+MISSING careerPath: Édouard Mendy
+MISSING careerPath: Pape Matar Sarr
+MISSING careerPath: Ismaïla Sarr
+MISSING careerPath: Moussa Niakhaté
+MISSING careerPath: Ibrahim Mbaye
+MISSING careerPath: Habib Diarra
+MISSING careerPath: Bara Sapoko Ndiaye
+MISSING careerPath: Mory Diaw
+MISSING careerPath: Antoine Mendy (footballer)
+MISSING careerPath: El Hadji Malick Diouf
+MISSING careerPath: Pape Gueye
+MISSING careerPath: Melvin Mastil
+MISSING careerPath: Aïssa Mandi
+MISSING careerPath: Achref Abada
+MISSING careerPath: Mohamed Amine Tougai
+MISSING careerPath: Zineddine Belaïd
+MISSING careerPath: Ramiz Zerrouki
+MISSING careerPath: Riyad Mahrez
+MISSING careerPath: Houssem Aouar
+MISSING careerPath: Amine Gouiri
+MISSING careerPath: Farès Chaïbi
+MISSING careerPath: Anis Hadj Moussa
+MISSING careerPath: Nadhir Benbouali
+MISSING careerPath: Jaouen Hadjam
+MISSING careerPath: Hicham Boudaoui
+MISSING careerPath: Rayan Aït-Nouri
+MISSING careerPath: Oussama Benbot
+MISSING careerPath: Rafik Belghali
+MISSING careerPath: Mohamed Amoura
+MISSING careerPath: Nabil Bentaleb
+MISSING careerPath: Adil Boulbina
+MISSING careerPath: Ramy Bensebaini
+MISSING careerPath: Ibrahim Maza
+MISSING careerPath: Luca Zidane
+MISSING careerPath: Yacine Titraoui
+MISSING careerPath: Farès Ghedjemis
+MISSING careerPath: Samir Chergui
+MISSING careerPath: Juan Musso
+MISSING careerPath: Marcos Senesi
+MISSING careerPath: Nicolás Tagliafico
+MISSING careerPath: Gonzalo Montiel
+MISSING careerPath: Leandro Paredes
+MISSING careerPath: Lisandro Martínez
+MISSING careerPath: Rodrigo De Paul
+MISSING careerPath: Valentín Barco
+MISSING careerPath: Julián Alvarez
+MISSING careerPath: Giovani Lo Celso
+MISSING careerPath: Gerónimo Rulli
+MISSING careerPath: Cristian Romero
+MISSING careerPath: Exequiel Palacios
+MISSING careerPath: Nicolás González (footballer, born 1998)
+MISSING careerPath: Thiago Almada
+MISSING careerPath: Giuliano Simeone
+MISSING careerPath: Nico Paz
+MISSING careerPath: Nicolás Otamendi
+MISSING careerPath: Alexis Mac Allister
+MISSING careerPath: José Manuel López (footballer)
+MISSING careerPath: Lautaro Martínez
+MISSING careerPath: Emiliano Martínez
+MISSING careerPath: Facundo Medina
+MISSING careerPath: Nahuel Molina
+MISSING careerPath: Alexander Schlager
+MISSING careerPath: David Affengruber (footballer, born 2001)
+MISSING careerPath: Kevin Danso
+MISSING careerPath: Xaver Schlager
+MISSING careerPath: Stefan Posch
+MISSING careerPath: Nicolas Seiwald
+MISSING careerPath: Marko Arnautović
+MISSING careerPath: David Alaba
+MISSING careerPath: Marcel Sabitzer
+MISSING careerPath: Florian Grillitsch
+MISSING careerPath: Michael Gregoritsch
+MISSING careerPath: Florian Wiegele
+MISSING careerPath: Patrick Pentz
+MISSING careerPath: Saša Kalajdžić
+MISSING careerPath: Philipp Lienhart
+MISSING careerPath: Phillipp Mwene
+MISSING careerPath: Carney Chukwuemeka
+MISSING careerPath: Romano Schmid
+MISSING careerPath: Dejan Ljubičić
+MISSING careerPath: Konrad Laimer
+MISSING careerPath: Patrick Wimmer
+MISSING careerPath: Alexander Prass
+MISSING careerPath: Marco Friedl
+MISSING careerPath: Paul Wanner
+MISSING careerPath: Michael Svoboda
+MISSING careerPath: Alessandro Schöpf
+MISSING careerPath: Yazeed Abulaila
+MISSING careerPath: Mohammad Abu Hashish
+MISSING careerPath: Abdallah Nasib
+MISSING careerPath: Husam Abu Dahab
+MISSING careerPath: Yazan Al-Arab
+MISSING careerPath: Amer Jamous
+MISSING careerPath: Mohammad Abu Zrayq
+MISSING careerPath: Noor Al-Rawabdeh
+MISSING careerPath: Ali Olwan
+MISSING careerPath: Musa Al-Taamari
+MISSING careerPath: Odeh Al-Fakhouri
+MISSING careerPath: Nour Bani Attiah
+MISSING careerPath: Mahmoud Al-Mardi
+MISSING careerPath: Rajaei Ayed
+MISSING careerPath: Ibrahim Sadeh
+MISSING careerPath: Mo Abualnadi
+MISSING careerPath: Salim Obaid
+MISSING careerPath: Mohammad Taha (footballer)
+MISSING careerPath: Saed Al-Rosan
+MISSING careerPath: Mohannad Abu Taha
+MISSING careerPath: Nizar Al-Rashdan
+MISSING careerPath: Abdallah Al-Fakhouri
+MISSING careerPath: Ihsan Haddad
+MISSING careerPath: Ali Azaizeh
+MISSING careerPath: Mohammad Al-Dawoud
+MISSING careerPath: Anas Badawi
+MISSING careerPath: David Ospina
+MISSING careerPath: Daniel Muñoz (footballer)
+MISSING careerPath: Jhon Lucumí
+MISSING careerPath: Santiago Arias
+MISSING careerPath: Kevin Castaño
+MISSING careerPath: Richard Ríos
+MISSING careerPath: Luis Díaz (footballer, born 1997)
+MISSING careerPath: Jorge Carrascal
+MISSING careerPath: Jhon Córdoba
+MISSING careerPath: James Rodríguez
+MISSING careerPath: Jhon Arias (footballer)
+MISSING careerPath: Camilo Vargas
+MISSING careerPath: Yerry Mina
+MISSING careerPath: Gustavo Puerta
+MISSING careerPath: Juan Portilla
+MISSING careerPath: Jefferson Lerma
+MISSING careerPath: Johan Mojica
+MISSING careerPath: Willer Ditta
+MISSING careerPath: Cucho Hernández
+MISSING careerPath: Juan Fernando Quintero
+MISSING careerPath: Jaminton Campaz
+MISSING careerPath: Deiver Machado
+MISSING careerPath: Davinson Sánchez
+MISSING careerPath: Álvaro Montero (Colombian footballer)
+MISSING careerPath: Luis Suárez (footballer, born 1997)
+MISSING careerPath: Andrés Gómez (footballer)
+MISSING careerPath: Lionel Mpasi
+MISSING careerPath: Aaron Wan-Bissaka
+MISSING careerPath: Steve Kapuadi
+MISSING careerPath: Axel Tuanzebe
+MISSING careerPath: Dylan Batubinsika
+MISSING careerPath: Ngal'ayel Mukau
+MISSING careerPath: Nathanaël Mbuku
+MISSING careerPath: Samuel Moutoussamy
+MISSING careerPath: Brian Cipenga
+MISSING careerPath: Théo Bongonda
+MISSING careerPath: Gaël Kakuta
+MISSING careerPath: Joris Kayembe
+MISSING careerPath: Meschak Elia
+MISSING careerPath: Noah Sadiki
+MISSING careerPath: Aaron Tshibola
+MISSING careerPath: Timothy Fayulu
+MISSING careerPath: Cédric Bakambu
+MISSING careerPath: Charles Pickel
+MISSING careerPath: Fiston Mayele
+MISSING careerPath: Yoane Wissa
+MISSING careerPath: Matthieu Epolo
+MISSING careerPath: Chancel Mbemba
+MISSING careerPath: Simon Banza
+MISSING careerPath: Gédéon Kalulu
+MISSING careerPath: Edo Kayembe
+MISSING careerPath: Arthur Masuaku
+MISSING careerPath: Nélson Semedo
+MISSING careerPath: Rúben Dias
+MISSING careerPath: Tomás Araújo
+MISSING careerPath: Matheus Nunes
+MISSING careerPath: Gonçalo Ramos
+MISSING careerPath: José Sá
+MISSING careerPath: Renato Veiga
+MISSING careerPath: Gonçalo Inácio
+MISSING careerPath: João Neves
+MISSING careerPath: Francisco Trincão
+MISSING careerPath: Gonçalo Guedes
+MISSING careerPath: João Cancelo
+MISSING careerPath: Rúben Neves
+MISSING careerPath: Rui Silva (footballer, born 1994)
+MISSING careerPath: Vitinha
+MISSING careerPath: Samú Costa
+MISSING careerPath: Nuno Mendes (footballer, born 2002)
+MISSING careerPath: Francisco Conceição
+MISSING careerPath: Utkir Yusupov
+MISSING careerPath: Abdukodir Khusanov
+MISSING careerPath: Khojiakbar Alijonov
+MISSING careerPath: Farrukh Sayfiev
+MISSING careerPath: Rustam Ashurmatov
+MISSING careerPath: Akmal Mozgovoy
+MISSING careerPath: Otabek Shukurov
+MISSING careerPath: Jamshid Iskanderov
+MISSING careerPath: Odiljon Hamrobekov
+MISSING careerPath: Jaloliddin Masharipov
+MISSING careerPath: Oston Urunov
+MISSING careerPath: Abduvohid Nematov
+MISSING careerPath: Sherzod Nasrullaev
+MISSING careerPath: Eldor Shomurodov
+MISSING careerPath: Umar Eshmurodov
+MISSING careerPath: Botirali Ergashev
+MISSING careerPath: Dostonbek Khamdamov
+MISSING careerPath: Abdulla Abdullaev
+MISSING careerPath: Azizjon Ganiev
+MISSING careerPath: Azizbek Amonov
+MISSING careerPath: Igor Sergeev
+MISSING careerPath: Abbosbek Fayzullaev
+MISSING careerPath: Sherzod Esanov
+MISSING careerPath: Bekhruz Karimov
+MISSING careerPath: Avazbek Ulmasaliev
+MISSING careerPath: Jakhongir Urozov
+MISSING careerPath: Dominik Livaković
+MISSING careerPath: Josip Stanišić
+MISSING careerPath: Marin Pongračić
+MISSING careerPath: Joško Gvardiol
+MISSING careerPath: Duje Ćaleta-Car
+MISSING careerPath: Josip Šutalo
+MISSING careerPath: Nikola Moro
+MISSING careerPath: Mateo Kovačić
+MISSING careerPath: Andrej Kramarić
+MISSING careerPath: Ante Budimir
+MISSING careerPath: Ivor Pandur
+MISSING careerPath: Nikola Vlašić
+MISSING careerPath: Mario Pašalić
+MISSING careerPath: Martin Baturina
+MISSING careerPath: Petar Sučić
+MISSING careerPath: Kristijan Jakić
+MISSING careerPath: Toni Fruk
+MISSING careerPath: Igor Matanović
+MISSING careerPath: Luka Sučić
+MISSING careerPath: Luka Vušković
+MISSING careerPath: Dominik Kotarski
+MISSING careerPath: Marco Pašalić
+MISSING careerPath: Martin Erlić
+MISSING careerPath: Petar Musa
+MISSING careerPath: Jordan Pickford
+MISSING careerPath: Ezri Konsa
+MISSING careerPath: Nico O'Reilly
+MISSING careerPath: John Stones
+MISSING careerPath: Marc Guéhi
+MISSING careerPath: Elliot Anderson (footballer)
+MISSING careerPath: Tino Livramento
+MISSING careerPath: Dean Henderson
+MISSING careerPath: Jordan Henderson
+MISSING careerPath: Dan Burn
+MISSING careerPath: Morgan Rogers
+MISSING careerPath: Anthony Gordon (footballer)
+MISSING careerPath: Ollie Watkins
+MISSING careerPath: Noni Madueke
+MISSING careerPath: Eberechi Eze
+MISSING careerPath: Ivan Toney
+MISSING careerPath: James Trafford
+MISSING careerPath: Reece James
+MISSING careerPath: Djed Spence
+MISSING careerPath: Jarell Quansah
+MISSING careerPath: Lawrence Ati-Zigi
+MISSING careerPath: Alidu Seidu
+MISSING careerPath: Caleb Yirenkyi
+MISSING careerPath: Jonas Adjetey
+MISSING careerPath: Thomas Partey
+MISSING careerPath: Abdul Mumin
+MISSING careerPath: Abdul Fatawu
+MISSING careerPath: Kwasi Sibo
+MISSING careerPath: Jordan Ayew
+MISSING careerPath: Brandon Thomas-Asante
+MISSING careerPath: Antoine Semenyo
+MISSING careerPath: Joseph Anang
+MISSING careerPath: Christopher Bonsu Baah
+MISSING careerPath: Gideon Mensah (footballer, born 1998)
+MISSING careerPath: Elisha Owusu
+MISSING careerPath: Benjamin Asare
+MISSING careerPath: Abdul Rahman Baba
+MISSING careerPath: Jerome Opoku
+MISSING careerPath: Iñaki Williams
+MISSING careerPath: Augustine Boakye
+MISSING careerPath: Kojo Peprah Oppong
+MISSING careerPath: Kamaldeen Sulemana
+MISSING careerPath: Derrick Luckassen
+MISSING careerPath: Ernest Nuamah
+MISSING careerPath: Prince Kwabena Adu
+MISSING careerPath: Marvin Senaya
+MISSING careerPath: Luis Mejía
+MISSING careerPath: César Blackman
+MISSING careerPath: José Córdoba
+MISSING careerPath: Fidel Escobar
+MISSING careerPath: Edgardo Fariña
+MISSING careerPath: Cristian Martínez (Panamanian footballer)
+MISSING careerPath: José Luis Rodríguez (footballer, born 1998)
+MISSING careerPath: Adalberto Carrasquilla
+MISSING careerPath: Tomás Rodríguez (footballer)
+MISSING careerPath: Ismael Díaz (footballer, born 1997)
+MISSING careerPath: Yoel Bárcenas
+MISSING careerPath: César Samudio
+MISSING careerPath: Jiovany Ramos
+MISSING careerPath: Carlos Harvey
+MISSING careerPath: Eric Davis (Panamanian footballer)
+MISSING careerPath: Andrés Andrade (footballer, born 1998)
+MISSING careerPath: José Fajardo (footballer)
+MISSING careerPath: Cecilio Waterman
+MISSING careerPath: Alberto Quintero (footballer)
+MISSING careerPath: Aníbal Godoy
+MISSING careerPath: César Yanis
+MISSING careerPath: Orlando Mosquera
+MISSING careerPath: Michael Amir Murillo
+MISSING careerPath: Azarias Londoño
+MISSING careerPath: Roderick Miller (footballer)
+MISSING careerPath: Jorge Gutiérrez (footballer)
+
+Total players: 1270
+Total issues: 1206
