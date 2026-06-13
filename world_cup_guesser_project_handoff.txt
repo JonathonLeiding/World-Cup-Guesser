@@ -1,0 +1,98 @@
+
+WORLD CUP GUESSER PROJECT HANDOFF
+
+PROJECT GOAL
+Build a mobile-first soccer guessing game for the user's girlfriend.
+Similar to a World Cup flag guessing game but with player photos.
+
+KEY FEATURES
+- 2026 World Cup players
+- Photo guessing
+- Easy/Medium/Hard/Random
+- Progressive hints
+- Mobile-first UI
+- Public website
+
+DATA SOURCES
+Primary: FIFA 2026 squad list PDF
+Fields:
+- name
+- country
+- position
+- shirt number
+- club
+- DOB
+- height
+- caps
+- goals
+
+Not reliably in FIFA:
+- career path
+- difficulty
+- aliases
+- images
+
+IMAGE PRIORITY
+1. Wikimedia Commons
+2. Wikipedia
+3. FIFA image
+4. Placeholder silhouette
+
+HINTS
+1. Country
+2. Position
+3. Club
+4. Shirt Number
+5. Caps and Goals
+6. Career Path
+7. Multiple Choice
+
+SCORING
+0 hints = 5 points
+1 hint = 4
+2 hints = 3
+3 hints = 2
+4+ hints = 1
+Multiple choice = 1
+Reveal answer = 0
+
+TRACK
+- Current Score
+- Current Streak
+- Best Streak
+- High Score
+
+SPELLING
+- Ignore capitalization
+- Ignore accents
+- Support aliases
+- Allow common names like Ronaldo, CR7, Mbappe
+
+KNOWN DATA ISSUES
+- marco-verratti ID points to Sandro Tonali
+- bukayo-saka-2 ID points to Kobbie Mainoo
+- Duplicate Pedri records
+
+TECH STACK
+- React or Next.js
+- TypeScript preferred
+- Local JSON initially
+- Replit MVP
+- Potential Vercel/Supabase later
+
+DO NOT OVERENGINEER
+No:
+- auth
+- accounts
+- payments
+- multiplayer
+- analytics
+
+NEXT STEPS
+1. Validate JSON
+2. Remove duplicates
+3. Fix images
+4. Build gameplay
+5. Test with 50-100 players
+6. Expand dataset
+7. Add career path enrichment
