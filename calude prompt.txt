@@ -1,0 +1,51 @@
+I have a GitHub repo for a mobile-first “World Cup Guesser” app. The app uses `player.json` as the main player database.
+
+The app shows a soccer player photo and gives hints like country, position, club, shirt number, caps/goals, and career path. The career path field is important because it becomes one of the later hints.
+
+Current problem:
+
+* `player.json` has many players.
+* Some career paths are missing.
+* A Python/Wikidata enrichment script only filled a small number of career paths.
+* I am not fully confident the filled career paths are correct.
+* Some records may have bad IDs, duplicate players, outdated clubs, or inaccurate data.
+
+Please inspect the repo and focus on the data quality.
+
+Main tasks:
+
+1. Open `player.json`.
+2. Validate every player object has the expected schema.
+3. Find duplicate IDs.
+4. Find duplicate players.
+5. Find records where the `id` does not match the `name`.
+6. Find missing or empty `careerPath` fields.
+7. Find career paths that look suspicious or incomplete.
+8. Verify existing career paths using reliable sources.
+9. Fill missing career paths when possible.
+10. Do not invent information.
+11. If a career path cannot be verified, leave it blank or add a `needsReview: true` field.
+12. Create a clear report of what was changed and what still needs review.
+
+Preferred career path format:
+Use a simple senior-club path useful for game hints, not every youth club.
+
+Example:
+Cristiano Ronaldo:
+[
+"Sporting CP",
+"Manchester United",
+"Real Madrid",
+"Juventus",
+"Manchester United",
+"Al Nassr"
+]
+
+Use reliable sources such as:
+
+* Wikipedia player infoboxes
+* Wikidata when structured data is available
+* Transfermarkt if accessible
+* Official club/player pages if available
+
+Please prioritize accuracy over filling every field.
